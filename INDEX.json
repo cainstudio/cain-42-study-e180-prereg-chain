@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e180-prereg-chain-2026-11-24",
+  "seal": "OMEGA-000000142",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T17:11:15Z",
+  "sealed_merkle_root": "4a6fcf30d73ab4c787dfe1d75aecb1737ac1b2528192bf76a6c5767a4597cc80",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]

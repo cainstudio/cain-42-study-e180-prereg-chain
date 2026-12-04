@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e180-prereg-chain-2026-11-24": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e180-prereg-chain-2026-11-24/",
+   "decision_id": "fd_1fd1567c16b94a158b65146b",
+   "ip_flagged": 0,
+   "merkle_root": "4a6fcf30d73ab4c787dfe1d75aecb1737ac1b2528192bf76a6c5767a4597cc80",
+   "seal_label": "OMEGA-000000142",
+   "seal_number": 142,
+   "sealed_at": "2026-11-24T17:11:15Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e180p_offline.py: exit 0 \u00b7 E180 prereg chain: 1385/1385 checks OK"
+  }
+ }
+}
